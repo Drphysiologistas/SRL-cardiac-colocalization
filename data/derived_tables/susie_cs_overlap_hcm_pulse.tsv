@@ -1,0 +1,10 @@
+pair	cs_a	cs_b	size_a	size_b	overlap_n	overlap_snps
+HCMxLV	L1	L1	13	1	0	""
+HCMxmuscle	L1	L1	13	1	0	""
+HCMxmuscle	L1	L2	13	6	0	""
+pulsexLV	L1	L1	15	3	1	4207285_T_C
+pulsexLV	L2	L1	20	3	0	""
+pulsexmuscle	L1	L1	15	2	1	4207285_T_C
+pulsexmuscle	L1	L2	15	7	0	""
+pulsexmuscle	L2	L1	20	2	0	""
+pulsexmuscle	L2	L2	20	7	0	""

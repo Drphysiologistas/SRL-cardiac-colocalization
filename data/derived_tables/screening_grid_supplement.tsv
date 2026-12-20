@@ -1,0 +1,41 @@
+family	accession	trait	qtl	nsnps_overlap	gwas_region_minp	PP.H3	PP.H4	PP.H4_p12_1e-6	label
+heart_failure	GCST009541	Heart failure	LV_leafcutter_4204634_4206727	1504	0.00457	0.034	0.011	0.001	inconclusive;not_informative_minP_rule
+heart_failure	GCST009541	Heart failure	Muscle_leafcutter_4204634_4206727	1505	0.00457	0.034	0.011	0.001	inconclusive;not_informative_minP_rule
+heart_failure	GCST009541	Heart failure	LV_ge_SRL	1504	0.00457	0.033	0.012	0.001	inconclusive;not_informative_minP_rule
+heart_failure	GCST009541	Heart failure	Muscle_ge_SRL	1505	0.00457	0.006	0.003	0.0	inconclusive;not_informative_minP_rule
+LV_mass	GCST90244711	Left ventricular mass	LV_leafcutter_4204634_4206727	1635	0.0001	0.15	0.073	0.008	inconclusive;not_informative_minP_rule
+LV_mass	GCST90244711	Left ventricular mass	Muscle_leafcutter_4204634_4206727	1632	0.0001	0.15	0.074	0.008	inconclusive;not_informative_minP_rule
+LV_mass	GCST90244711	Left ventricular mass	LV_ge_SRL	1635	0.0001	0.141	0.085	0.009	inconclusive;not_informative_minP_rule
+LV_mass	GCST90244711	Left ventricular mass	Muscle_ge_SRL	1632	0.0001	0.029	0.018	0.002	inconclusive;not_informative_minP_rule
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	LV_leafcutter_4204634_4206727	1252	7.98e-10	0.074	0.926	0.556	shared_PP.H4>=0.80
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	Muscle_leafcutter_4204634_4206727	1250	7.98e-10	0.074	0.926	0.556	shared_PP.H4>=0.80
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	LV_ge_SRL	1252	7.98e-10	0.701	0.259	0.034	inconclusive
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	Muscle_ge_SRL	1250	7.98e-10	0.138	0.097	0.011	inconclusive;not_informative_minP_rule
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	LV_leafcutter_4204634_4206727	1635	2.1e-06	0.751	0.014	0.001	inconclusive;not_informative_minP_rule
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	Muscle_leafcutter_4204634_4206727	1632	2.1e-06	0.75	0.016	0.002	inconclusive;not_informative_minP_rule
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	LV_ge_SRL	1635	2.1e-06	0.675	0.071	0.008	inconclusive;not_informative_minP_rule
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	Muscle_ge_SRL	1632	2.1e-06	0.133	0.053	0.006	inconclusive;not_informative_minP_rule
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	LV_leafcutter_4204634_4206727	1869	1.037e-13	0.656	0.344	0.05	inconclusive
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	Muscle_leafcutter_4204634_4206727	1933	1.037e-13	0.583	0.417	0.067	inconclusive
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	LV_ge_SRL	1869	1.037e-13	0.803	0.157	0.018	distinct_PP.H3>=0.80
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	Muscle_ge_SRL	1933	1.037e-13	0.185	0.092	0.01	inconclusive;not_informative_minP_rule
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	LV_leafcutter_4204634_4206727	1869	3.1140000000000005e-26	1.0	0.0	0.0	distinct_PP.H3>=0.80
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	Muscle_leafcutter_4204634_4206727	1933	3.1140000000000005e-26	1.0	0.0	0.0	distinct_PP.H3>=0.80
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	LV_ge_SRL	1869	3.1140000000000005e-26	0.952	0.002	0.0	distinct_PP.H3>=0.80
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	Muscle_ge_SRL	1933	3.1140000000000005e-26	0.178	0.13	0.015	inconclusive;not_informative_minP_rule
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	LV_leafcutter_4204634_4206727	1869	4.97e-16	1.0	0.0	0.0	distinct_PP.H3>=0.80
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	Muscle_leafcutter_4204634_4206727	1933	4.97e-16	1.0	0.0	0.0	distinct_PP.H3>=0.80
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	LV_ge_SRL	1869	4.97e-16	0.952	0.002	0.0	distinct_PP.H3>=0.80
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	Muscle_ge_SRL	1933	4.97e-16	0.192	0.061	0.006	inconclusive;not_informative_minP_rule
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	LV_leafcutter_4204634_4206727	2012	1.9054607179632443e-11	0.075	0.925	0.554	shared_PP.H4>=0.80
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	Muscle_leafcutter_4204634_4206727	2091	1.9054607179632443e-11	0.136	0.864	0.388	shared_PP.H4>=0.80
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	LV_ge_SRL	2012	1.9054607179632443e-11	0.586	0.385	0.059	inconclusive
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	Muscle_ge_SRL	2091	1.9054607179632443e-11	0.201	0.072	0.008	inconclusive;not_informative_minP_rule
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	LV_leafcutter_4204634_4206727	1922	3.8626912873372e-08	0.899	0.095	0.01	distinct_PP.H3>=0.80
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	Muscle_leafcutter_4204634_4206727	1955	3.8626912873372e-08	0.898	0.097	0.011	distinct_PP.H3>=0.80
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	LV_ge_SRL	1922	3.8626912873372e-08	0.925	0.024	0.002	distinct_PP.H3>=0.80
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	Muscle_ge_SRL	1955	3.8626912873372e-08	0.153	0.259	0.034	inconclusive;not_informative_minP_rule
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	LV_leafcutter_4204634_4206727	1922	4.45748612496676e-07	0.761	0.202	0.025	inconclusive
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	Muscle_leafcutter_4204634_4206727	1955	4.45748612496676e-07	0.765	0.197	0.024	inconclusive
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	LV_ge_SRL	1922	4.45748612496676e-07	0.848	0.066	0.007	distinct_PP.H3>=0.80
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	Muscle_ge_SRL	1955	4.45748612496676e-07	0.148	0.252	0.033	inconclusive;not_informative_minP_rule

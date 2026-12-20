@@ -1,0 +1,7 @@
+a	b	overlap_keys
+HCM	pulse	20
+HCM	LV_leafcutter	0
+HCM	Muscle_leafcutter	0
+pulse	LV_leafcutter	2
+pulse	Muscle_leafcutter	0
+LV_leafcutter	Muscle_leafcutter	2

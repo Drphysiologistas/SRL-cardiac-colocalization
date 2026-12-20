@@ -1,0 +1,9 @@
+tissue	qtd	url	region_lines	junction_rows
+adipose_subcutaneous	QTD000120	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000120/QTD000120.cc.tsv.gz	27605	0
+artery_tibial	QTD000145	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000145/QTD000145.cc.tsv.gz	32265	2191
+breast	QTD000215	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000215/QTD000215.cc.tsv.gz	24183	0
+fibroblast	QTD000220	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000220/QTD000220.cc.tsv.gz	34193	0
+lung	QTD000275	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000275/QTD000275.cc.tsv.gz	26467	0
+skin_sun_exposed	QTD000320	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000320/QTD000320.cc.tsv.gz	35721	0
+thyroid	QTD000345	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000345/QTD000345.cc.tsv.gz	42113	0
+blood	QTD000360	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000360/QTD000360.cc.tsv.gz	22409	0

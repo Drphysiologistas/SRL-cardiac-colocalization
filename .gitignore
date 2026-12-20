@@ -1,0 +1,13 @@
+# Large / restricted source data and intermediates — do not commit.
+# (This package ships manifests + derived tables only; see data/README_data_access.md)
+*.vcf.gz
+*.vcf.gz.tbi
+*.npz
+*.rds
+*.h.tsv.gz
+*.cc.tsv.gz
+*.cc.parquet
+__pycache__/
+*.pyc
+.Rhistory
+.venv/

@@ -1,0 +1,31 @@
+family	accession	trait	variant_label	rsid	pos_b38	status	effect_allele	other_allele	beta	se	eaf	p	region_rows	region_minp_rsid	region_minp_pos	region_minp_p
+heart_failure	GCST009541	Heart failure	index	rs58255304	4206754	absent							1672	rs17199128	3996040	0.00457
+heart_failure	GCST009541	Heart failure	proxy_rs9924822	rs9924822	4207285	present	t	c	0.0104	0.0092		0.2605	1672	rs17199128	3996040	0.00457
+heart_failure	GCST009541	Heart failure	proxy_rs889807	rs889807	4208172	present	t	c	0.0141	0.008		0.07647	1672	rs17199128	3996040	0.00457
+LV_mass	GCST90244711	Left ventricular mass	index	rs58255304	4206754	present	T	TC	-0.172515	0.162503	0.482893	0.3	1872	rs3901638	4310283	0.0001
+LV_mass	GCST90244711	Left ventricular mass	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.166169	0.16212	0.482025	0.31	1872	rs3901638	4310283	0.0001
+LV_mass	GCST90244711	Left ventricular mass	proxy_rs889807	rs889807	4208172	present	C	T	-0.137329	0.162125	0.508783	0.41	1872	rs3901638	4310283	0.0001
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	index	rs58255304	4206754	absent							1353	rs28575249	4216061	7.98e-10
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.11164071	0.01998301	0.486318	2.313e-08	1353	rs28575249	4216061	7.98e-10
+HCM	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	proxy_rs889807	rs889807	4208172	present	C	T	-0.11709903	0.01980487	0.50997	3.367e-09	1353	rs28575249	4216061	7.98e-10
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	index	rs58255304	4206754	present	T	TC	-0.06208	0.0459352	0.4824739999999999	0.18	1873	rs3848370	4310313	2.1e-06
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.0566877	0.0458299	0.481701	0.22	1873	rs3848370	4310313	2.1e-06
+LV_mass	GCST90435260	Left ventricular mass (indexed to body surface area)	proxy_rs889807	rs889807	4208172	present	C	T	-0.0420194	0.0458301	0.508915	0.36	1873	rs3848370	4310313	2.1e-06
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	index	rs58255304	4206754	present	T	TC	-0.01654	0.002503	0.4874	3.87e-11	4173	rs8046884	4219557	1.037e-13
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.01683	0.002579	0.483	6.732e-11	4173	rs8046884	4219557	1.037e-13
+heart_rate_pulse	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	proxy_rs889807	rs889807	4208172	present	C	T	-0.01812	0.002585	0.5054000000000001	2.411e-12	4173	rs8046884	4219557	1.037e-13
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	index	rs58255304	4206754	present	T	TC	-0.02347	0.002617	0.4874	3.057e-19	4173	rs75928020	4233041	3.1140000000000005e-26
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.02395	0.002697	0.483	6.714e-19	4173	rs75928020	4233041	3.1140000000000005e-26
+heart_rate_pulse	GCST90476338	heart rate (HR, mean, inv-normal transformed)	proxy_rs889807	rs889807	4208172	present	C	T	-0.02564	0.002703	0.5054000000000001	2.4600000000000003e-21	4173	rs75928020	4233041	3.1140000000000005e-26
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	index	rs58255304	4206754	present	T	TC	-0.00133	0.002494	0.4874	0.5938	4173	rs12448223	4104550	4.97e-16
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.001535	0.00257	0.483	0.5502	4173	rs12448223	4104550	4.97e-16
+blood_pressure	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	proxy_rs889807	rs889807	4208172	present	C	T	-0.001664	0.002576	0.5054000000000001	0.5184	4173	rs12448223	4104550	4.97e-16
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	index	rs58255304	4206754	present	T	TC	-0.01586	0.002549	0.4843	4.943106869868363e-10	5105	rs60533028	4211781	1.9054607179632443e-11
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	proxy_rs9924822	rs9924822	4207285	present	C	T	-0.01618	0.002543	0.4835	1.9815270258051006e-10	5105	rs60533028	4211781	1.9054607179632443e-11
+heart_rate_pulse	GCST90691730	Pulse rate, automated reading (UKB data field 102)	proxy_rs889807	rs889807	4208172	present	C	T	-0.01697	0.002544	0.5123	2.570395782768865e-11	5105	rs60533028	4211781	1.9054607179632443e-11
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	index	rs58255304	4206754	present	T	TC	0.0241686	0.00590368	0.477425	4.24345889828027e-05	5950	rs868302	4207685	3.8626912873372e-08
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	proxy_rs9924822	rs9924822	4207285	present	C	T	0.0241148	0.00589932	0.47758	4.35632226689966e-05	5950	rs868302	4207685	3.8626912873372e-08
+LV_EF_volume_candidate	GCST90797571	Left ventricular end-diastolic volume	proxy_rs889807	rs889807	4208172	present	C	T	0.0288068	0.00589839	0.506106	1.0403752212508e-06	5950	rs868302	4207685	3.8626912873372e-08
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	index	rs58255304	4206754	present	T	TC	0.0224011	0.00590554	0.477459	0.0001486996683838	5948	rs868302	4207685	4.45748612496676e-07
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	proxy_rs9924822	rs9924822	4207285	present	C	T	0.0224511	0.00590117	0.477614	0.0001420823069474	5948	rs868302	4207685	4.45748612496676e-07
+LV_EF_volume_candidate	GCST90797574	Left ventricular end-systolic volume	proxy_rs889807	rs889807	4208172	present	C	T	0.0284551	0.00590029	0.506143	1.41657639273766e-06	5948	rs868302	4207685	4.45748612496676e-07

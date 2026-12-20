@@ -1,0 +1,7 @@
+rsid	build	chrom	start	end	allele_string	strand	minor_allele	MAF	var_class	consequence
+rs58255304	GRCh38	16	4206755	4206759	CCCCC/CCC/CCCC	1	CCCC	0.498823	indel	intron_variant
+rs9924822	GRCh38	16	4207285	4207285	T/A/C	1			SNP	intron_variant
+rs889807	GRCh38	16	4208172	4208172	T/C	1			SNP	intron_variant
+rs58255304	GRCh37	16	4256756	4256760	CCCCC/CCC/CCCC	1			indel	frameshift_variant
+rs9924822	GRCh37	16	4257286	4257286	T/A/C	1	C	0.498203	SNP	missense_variant
+rs889807	GRCh37	16	4258173	4258173	T/C	1	C	0.449481	SNP	intron_variant

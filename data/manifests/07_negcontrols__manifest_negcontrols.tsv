@@ -1,0 +1,4 @@
+file	source	bytes	sha256	note
+data/strengthening/negcontrols_gtexv10/QTD000145_cc_chr16_region.tsv	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/sumstats/QTS000015/QTD000145/QTD000145.cc.tsv.gz (tabix region chr16:3956754-4456754)	5343813	7fb768cf812ab330fd357821a2316cb81466939059a7a3653eac8b2a3ddb6c89	
+results/tables/negative_controls_gene_symbols.tsv	this script	18389	50e2dcb2775c0d45d4b2e5649bd9bdaf6ba647e31aeba985ba4eccfd999ad57d	top-3 non-SRL leafcutter cc traits/tissue x HCMonly/pulse x p12 grid
+data/strengthening/negcontrols_gtexv10/ensembl_gene_annotation.json	Ensembl REST lookup/id	1368	9dc6409faba4d1b7c6e8c46ac21f865974e01eb8deeed83f953da94aa6ebeb5c	

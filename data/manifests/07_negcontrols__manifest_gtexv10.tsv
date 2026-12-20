@@ -1,0 +1,8 @@
+file	source	bytes	sha256	note
+data/strengthening/negcontrols_gtexv10/dataset_metadata_r8.tsv	https://raw.githubusercontent.com/eQTL-Catalogue/eQTL-Catalogue-resources/master/data_tables/dataset_metadata_r8.tsv	124058	61aa656ff9aadcc7d0e94636d7356172c80553eb7649e8a89923a042b2577890	r8 metadata; QTS000015=GTEx_v10 leafcutter
+data/strengthening/negcontrols_gtexv10/gtex_v10_source_probes.json	GCS JSON API listing adult-gtex bulk-qtl/v10	1572	193ca31a79284ccab17e1ba758fbad221a45c8636942b126e269efa1958d3c15	
+data/strengthening/negcontrols_gtexv10/QTD000260_r8_GTExv10_cc_chr16_region.tsv	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/sumstats/QTS000015/QTD000260/QTD000260.cc.parquet	3851839	e01f7c46f03eaf5282bdfbdede239b8bd900650d58e198f167b17c2b16dd2e1a	range-extracted chr16:3956754-4456754; fetched 13258596 of 701648740 bytes
+data/strengthening/negcontrols_gtexv10/QTD000285_r8_GTExv10_cc_chr16_region.tsv	https://ftp.ebi.ac.uk/pub/databases/spot/eQTL/r8/sumstats/QTS000015/QTD000285/QTD000285.cc.parquet	7922469	05d81381f04e56198b0cf1906f11f61481938ebe83d17522f02a8bc6e7f7f20b	range-extracted chr16:3956754-4456754; fetched 15980842 of 1311496490 bytes
+results/tables/gtex_v10_coloc.tsv	this script	5446	70337ec0868499babc66313f11c834d823c6f012add7528f73213f8ff4f11742	v10 r8 vs v8 r7, HCMonly/pulse, p12 grid
+results/tables/gtex_v10_junction_effects.tsv	r8 extract + r7 region + portal signif probe	2178	8bfb116f9275d3fb7dfd6559745a3e6b592462248db99b14a64ea05eefbb3415	
+data/strengthening/negcontrols_gtexv10/extract_info.json	this script	652	998944b4aca6892bddbe078dc617b926fbda08441eb2b47a01124251eabefa92	

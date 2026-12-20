@@ -1,0 +1,76 @@
+family_label	m_performed	accession	trait	variant	p	bonferroni_alpha_0.05	bonferroni_p	bh_q	survives_bonferroni_0.05	survives_bh_fdr_0.05	source
+A_screening_lookup	28	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs889807	2.4600000000000003e-21	0.0017857142857142859	6.888000000000001e-20	6.888000000000001e-20	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs58255304	3.057e-19	0.0017857142857142859	8.5596e-18	4.2798e-18	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs9924822	6.714e-19	0.0017857142857142859	1.87992e-17	6.2664e-18	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs889807	2.411e-12	0.0017857142857142859	6.7508e-11	1.6877e-11	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs889807	2.570395782768865e-11	0.0017857142857142859	7.197108191752821e-10	1.4394216383505642e-10	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs58255304	3.87e-11	0.0017857142857142859	1.0836e-09	1.806e-10	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs9924822	6.732e-11	0.0017857142857142859	1.88496e-09	2.6928e-10	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs9924822	1.9815270258051006e-10	0.0017857142857142859	5.5482756722542816e-09	6.935344590317852e-10	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs58255304	4.943106869868362e-10	0.0017857142857142859	1.3840699235631413e-08	1.5378554706257127e-09	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	rs889807	3.367e-09	0.0017857142857142859	9.4276e-08	9.4276e-09	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	rs9924822	2.313e-08	0.0017857142857142859	6.4764e-07	5.8876363636363635e-08	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797571	Left ventricular end-diastolic volume	rs889807	1.0403752212508e-06	0.0017857142857142859	2.91305061950224e-05	2.427542182918533e-06	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797574	Left ventricular end-systolic volume	rs889807	1.41657639273766e-06	0.0017857142857142859	3.966413899665448e-05	3.051087615127268e-06	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797571	Left ventricular end-diastolic volume	rs58255304	4.24345889828027e-05	0.0017857142857142859	0.0011881684915184757	8.131801564879365e-05	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797571	Left ventricular end-diastolic volume	rs9924822	4.35632226689966e-05	0.0017857142857142859	0.0012197702347319047	8.131801564879365e-05	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797574	Left ventricular end-systolic volume	rs9924822	0.0001420823069474	0.0017857142857142859	0.0039783045945272	0.00024491710086743527	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90797574	Left ventricular end-systolic volume	rs58255304	0.0001486996683838	0.0017857142857142859	0.004163590714746399	0.00024491710086743527	True	True	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST009541	Heart failure	rs889807	0.07647	0.0017857142857142859	1.0	0.11895333333333331	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90435260	Left ventricular mass (indexed to body surface area)	rs58255304	0.18	0.0017857142857142859	1.0	0.26526315789473687	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90435260	Left ventricular mass (indexed to body surface area)	rs9924822	0.22	0.0017857142857142859	1.0	0.308	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST009541	Heart failure	rs9924822	0.2605	0.0017857142857142859	1.0	0.3473333333333334	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90244711	Left ventricular mass	rs58255304	0.3	0.0017857142857142859	1.0	0.3773913043478261	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90244711	Left ventricular mass	rs9924822	0.31	0.0017857142857142859	1.0	0.3773913043478261	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90435260	Left ventricular mass (indexed to body surface area)	rs889807	0.36	0.0017857142857142859	1.0	0.42	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90244711	Left ventricular mass	rs889807	0.41	0.0017857142857142859	1.0	0.45919999999999994	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs889807	0.5184	0.0017857142857142859	1.0	0.5582769230769231	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs9924822	0.5502	0.0017857142857142859	1.0	0.5705777777777777	False	False	gwascatalog_srl_lookup.tsv
+A_screening_lookup	28	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs58255304	0.5938	0.0017857142857142859	1.0	0.5938	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs889807	2.4600000000000003e-21	0.0010638297872340426	1.1562000000000002e-19	1.1562000000000002e-19	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs58255304	3.057e-19	0.0010638297872340426	1.43679e-17	7.18395e-18	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476338	heart rate (HR, mean, inv-normal transformed)	rs9924822	6.714e-19	0.0010638297872340426	3.15558e-17	1.05186e-17	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90179162	QRS duration (catalog record)	rs58255304	2e-12	0.0010638297872340426	9.4e-11	2.26634e-11	True	True	draft text (rounded)
+B_expanded_draft_lookup	47	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs889807	2.411e-12	0.0010638297872340426	1.13317e-10	2.26634e-11	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs889807	2.570395782768865e-11	0.0010638297872340426	1.2080860179013664e-09	2.0134766965022773e-10	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs58255304	3.87e-11	0.0010638297872340426	1.8189e-09	2.5984285714285713e-10	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476334	heart rate (HR, maximum, inv-normal transformed)	rs9924822	6.732e-11	0.0010638297872340426	3.16404e-09	3.95505e-10	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs9924822	1.9815270258051006e-10	0.0010638297872340426	9.313177021283973e-09	1.0347974468093303e-09	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90691730	Pulse rate, automated reading (UKB data field 102)	rs58255304	4.943106869868362e-10	0.0010638297872340426	2.3232602288381303e-08	2.3232602288381302e-09	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	rs889807	3.367e-09	0.0010638297872340426	1.58249e-07	1.4386272727272727e-08	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90435257	Hypertrophic cardiomyopathy (MTAG)	rs9924822	2.313e-08	0.0010638297872340426	1.08711e-06	9.05925e-08	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST006630	Diastolic blood pressure (Evangelou)	rs9924822	5.3e-07	0.0010638297872340426	2.491e-05	1.9161538461538462e-06	True	True	draft text (rounded)
+B_expanded_draft_lookup	47	GCST90797571	Left ventricular end-diastolic volume	rs889807	1.0403752212508e-06	0.0010638297872340426	4.88976353987876e-05	3.492688242770543e-06	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST006624	Systolic blood pressure (Evangelou)	rs9924822	1.3e-06	0.0010638297872340426	6.110000000000001e-05	4.073333333333334e-06	True	True	draft text (rounded)
+B_expanded_draft_lookup	47	GCST90797574	Left ventricular end-systolic volume	rs889807	1.41657639273766e-06	0.0010638297872340426	6.657909045867003e-05	4.161193153666877e-06	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90435254	Hypertrophic cardiomyopathy (HCM only)	rs9924822	2.04e-05	0.0010638297872340426	0.0009588000000000001	5.640000000000001e-05	True	True	editorial_fixes region file
+B_expanded_draft_lookup	47	GCST90435254	Hypertrophic cardiomyopathy (HCM only)	rs889807	2.89e-05	0.0010638297872340426	0.0013583	7.546111111111112e-05	True	True	editorial_fixes region file
+B_expanded_draft_lookup	47	GCST90797571	Left ventricular end-diastolic volume	rs58255304	4.24345889828027e-05	0.0010638297872340426	0.001994425682191727	0.000102373573272142	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90797571	Left ventricular end-diastolic volume	rs9924822	4.35632226689966e-05	0.0010638297872340426	0.00204747146544284	0.000102373573272142	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90797574	Left ventricular end-systolic volume	rs9924822	0.0001420823069474	0.0010638297872340426	0.0066778684265278	0.00031767656427448177	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90797574	Left ventricular end-systolic volume	rs58255304	0.0001486996683838	0.0010638297872340426	0.006988884414038599	0.00031767656427448177	True	True	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005846	Exercise heart rate HRR10 (Verweij)	rs9924822	0.018	0.0010638297872340426	0.846	0.036782608695652176	False	True	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST005846	Exercise heart rate HRR10 (Verweij)	rs889807	0.025	0.0010638297872340426	1.0	0.04895833333333333	False	True	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST005847	Exercise heart rate HRR20 (Verweij)	rs889807	0.07	0.0010638297872340426	1.0	0.12834615384615383	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90624624	QRS duration (small)	rs889807	0.071	0.0010638297872340426	1.0	0.12834615384615383	False	False	draft text (rounded)
+B_expanded_draft_lookup	47	GCST009541	Heart failure	rs889807	0.07647	0.0010638297872340426	1.0	0.12925	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005847	Exercise heart rate HRR20 (Verweij)	rs9924822	0.077	0.0010638297872340426	1.0	0.12925	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90435260	Left ventricular mass (indexed to body surface area)	rs58255304	0.18	0.0010638297872340426	1.0	0.29172413793103447	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005848	Exercise heart rate HRR50 (Verweij)	rs9924822	0.19	0.0010638297872340426	1.0	0.29766666666666663	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90435260	Left ventricular mass (indexed to body surface area)	rs9924822	0.22	0.0010638297872340426	1.0	0.3335483870967742	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005848	Exercise heart rate HRR50 (Verweij)	rs889807	0.23	0.0010638297872340426	1.0	0.3378125	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST009541	Heart failure	rs9924822	0.2605	0.0010638297872340426	1.0	0.3710151515151515	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90244711	Left ventricular mass	rs58255304	0.3	0.0010638297872340426	1.0	0.4047222222222222	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90244711	Left ventricular mass	rs9924822	0.31	0.0010638297872340426	1.0	0.4047222222222222	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005850	Exercise heart rate HRR30 (Verweij)	rs889807	0.31	0.0010638297872340426	1.0	0.4047222222222222	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST005850	Exercise heart rate HRR30 (Verweij)	rs9924822	0.34	0.0010638297872340426	1.0	0.4318918918918919	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90435260	Left ventricular mass (indexed to body surface area)	rs889807	0.36	0.0010638297872340426	1.0	0.4452631578947368	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90244711	Left ventricular mass	rs889807	0.41	0.0010638297872340426	1.0	0.4941025641025641	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005849	Exercise heart rate HRR40 (Verweij)	rs9924822	0.48	0.0010638297872340426	1.0	0.564	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs889807	0.5184	0.0010638297872340426	1.0	0.5942634146341463	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs9924822	0.5502	0.0010638297872340426	1.0	0.6157	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST90476403	systolic blood pressure (SBP, mean, inv-normal transformed)	rs58255304	0.5938	0.0010638297872340426	1.0	0.6490372093023256	False	False	gwascatalog_srl_lookup.tsv
+B_expanded_draft_lookup	47	GCST005849	Exercise heart rate HRR40 (Verweij)	rs889807	0.62	0.0010638297872340426	1.0	0.6622727272727272	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST90435254	Hypertrophic cardiomyopathy (HCM only)	rs58255304	0.665604	0.0010638297872340426	1.0	0.6951864	False	False	editorial_fixes region file
+B_expanded_draft_lookup	47	GCST005845	Exercise heart rate Hrinc (Verweij)	rs9924822	0.72	0.0010638297872340426	1.0	0.7356521739130434	False	False	data/verweij2018/srl_lookup_raw.json
+B_expanded_draft_lookup	47	GCST005845	Exercise heart rate Hrinc (Verweij)	rs889807	0.82	0.0010638297872340426	1.0	0.82	False	False	data/verweij2018/srl_lookup_raw.json

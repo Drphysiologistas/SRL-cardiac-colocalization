@@ -1,0 +1,32 @@
+# Key analysis parameters, transcribed 2026-12-19 from the original scripts
+# and manuscript for convenience. This file is documentation only: the
+# scripts do not read it, and the scripts remain the authoritative record.
+locus:
+  gene: SRL
+  index_variant: rs58255304
+  index_position_grch38: "chr16:4206754"   # TC>T deletion; T = frame-restoring
+  proxies: [rs9924822, rs889807]
+  region_grch38: "chr16:3956754-4456754"  # +/-250 kb around index
+  junction: "chr16:4204634:4206727"       # leafcutter, ends at long-form exon start
+coloc_abf:
+  priors: {p1: 1.0e-4, p2: 1.0e-4, p12_primary: 1.0e-5, p12_sensitivity: [5.0e-6, 1.0e-6]}
+  wakefield_W: {hcm_log_odds: 0.04, quantitative: 0.0225}  # 0.2^2 / 0.15^2
+  shared_threshold_PP_H4: 0.80
+  distinct_threshold_PP_H3: 0.80
+  informativeness_rule: "regional min P < 1e-6 in both datasets (primary HCM-only pairs excepted, see manuscript)"
+  windows_kb_sensitivity: [250, 100, 50]
+susie_coloc:
+  L: 10
+  coverage: 0.95
+  priors: {p1: 1.0e-4, p2: 1.0e-4, p12: [1.0e-5, 5.0e-6, 1.0e-6]}
+  maf_filter: 0.01        # LD panel and each dataset, where available
+  ld_primary: "1000 Genomes high-coverage EUR, n=503"
+  ld_stress: {AFR: 661, EAS: 504, SAS: 489}
+  hcm_only: {cases: 5900, controls: 68359, type: "case-control with case fraction"}
+  hcm_mtag: {effective_N: 28106, type: "case-control, no case fraction (impact NOT VERIFIED in manuscript)"}
+  pulse_N: 396667
+primary_datasets:
+  gwas: {hcm_only: GCST90435254, hcm_mtag_sensitivity: GCST90435257, pulse: GCST90691730}
+  qtl_v8_r7: {lv_sqtl: QTD000260, muscle_sqtl: QTD000285, lv_eqtl: QTD000256, muscle_eqtl: QTD000281}
+  qtl_v10_r8: {study: QTS000015, lv_sqtl: QTD000260, muscle_sqtl: QTD000285}
+missing_generators: "see docs/MISSING_COMPONENTS.md (coloc_abf_hcmonly, gnomAD, screening grid, junction presence, HCM-only extract, Ensembl gene fetch, TIFF)"

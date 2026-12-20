@@ -1,0 +1,13 @@
+# Observed in system Python 3.12.3 at packaging (2026-12-19).
+# Run-time versions were not lockfile-recorded; see environment/README.md.
+pandas==2.1.4
+numpy==1.26.4
+scipy==1.11.4
+matplotlib==3.6.3
+requests==2.31.0
+Pillow==10.2.0
+openpyxl==3.1.2
+python-docx==1.1.0
+# Required only by scripts/07_strengthening_negcontrols_gtexv10/gtex_v10_sqtl.py;
+# version unverified (not installed in the system Python checked):
+pyarrow
