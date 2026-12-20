@@ -1,24 +1,16 @@
 {
-  "_comment": "[AUTHOR TO COMPLETE: replace every placeholder and delete this _comment field before tagging a GitHub release for Zenodo archiving. No DOI exists yet.]",
-  "title": "SRL_Analysis: colocalization of SRL splicing signals with hypertrophic cardiomyopathy and pulse rate at a locus containing a common predicted frameshift",
+  "title": "SRL_Analysis: colocalization of SRL splicing signals with hypertrophic cardiomyopathy and pulse rate",
   "upload_type": "software",
-  "description": "Analysis code, derived tables, provenance manifests and figures for colocalization (coloc.abf and SuSiE-coloc) of GWAS signals for hypertrophic cardiomyopathy (GCST90435254/GCST90435257) and pulse rate (GCST90691730) with GTEx SRL leafcutter splicing QTLs (eQTL Catalogue QTD000260/QTD000285) in left ventricle and skeletal muscle, using public summary statistics. Includes explicit missing-code disclosure (docs/MISSING_COMPONENTS.md): coloc_abf_hcmonly.tsv generator, gnomAD re-derivation, screening-grid and junction-presence generators were not found in the project and no replacements are presented as originals.",
+  "description": "Analysis code, derived tables, provenance manifests and figures for colocalization (coloc / SuSiE) of SRL (sarcalumenin) splicing QTL signals with hypertrophic cardiomyopathy and pulse rate GWAS signals.",
   "creators": [
     {
-      "name": "[AUTHOR TO COMPLETE: Family name, Given name]",
-      "affiliation": "[AUTHOR TO COMPLETE]",
-      "orcid": "[AUTHOR TO COMPLETE: XXXX-XXXX-XXXX-XXXX]"
+      "name": "Abdel Monsef, Ahmed Shaban",
+      "affiliation": "Department of Anatomy and Physiology, College of Medicine, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 13317, Saudi Arabia",
+      "orcid": "0000-0002-4235-1613"
     }
   ],
   "keywords": ["SRL", "sarcalumenin", "colocalization", "SuSiE", "GWAS", "splicing QTL", "hypertrophic cardiomyopathy", "pulse rate"],
-  "license": "[AUTHOR TO COMPLETE: confirm, e.g. mit]",
-  "version": "[AUTHOR TO COMPLETE: e.g. 1.0.0]",
-  "access_right": "open",
-  "related_identifiers": [
-    {
-      "identifier": "[AUTHOR TO COMPLETE: manuscript DOI once available, or delete this entry]",
-      "relation": "isSupplementTo",
-      "scheme": "doi"
-    }
-  ]
+  "license": "mit",
+  "version": "1.0.0",
+  "access_right": "open"
 }
