@@ -1,7 +1,9 @@
 # Missing components — explicit disclosure
 
 Prepared 2026-12-19 by code inventory of the project tree. **No replacement
-scripts were written and nothing below is presented as original code.**
+scripts were written at that time and nothing below is presented as original
+code.** Update 2026-12-20: item A1 now has a clearly labelled reconstructed
+driver (see A1); all other items remain as disclosed.
 "Missing" means: no script in the project tree was found that generates the
 item (searched all 38 `.py`/`.R` files for the output filename and for write
 calls). Items that *do* have generators are listed at the end so the boundary
@@ -15,6 +17,11 @@ is auditable.
    itself is present (`scripts/01_extraction_screening/coloc_abf.py`), so the
    computation is reproducible in principle, but the exact driver (variant
    intersection, windows, output formatting) is not in the project.
+   **Update 2026-12-20:** reconstructed driver added at
+   `scripts/04_editorial_hcmonly_noncardiac/coloc_abf_hcmonly.py`, labelled
+   as reconstructed from documented parameters (not original code). It
+   reproduces `coloc_abf_hcmonly.tsv` exactly (18 rows, max abs. numeric
+   difference 0.0).
 2. **gnomAD r4 frequency re-derivation** (22.8% homozygous frameshifting
    reference allele, 17,298/75,984; 6.2% African to 52.3% East Asian; Middle
    Eastern deletion frequency 0.607) — no script, and no gnomAD source

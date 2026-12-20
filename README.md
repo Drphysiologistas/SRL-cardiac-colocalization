@@ -13,8 +13,10 @@ yet** — see "Publishing this package" below).
 > `coloc_abf_hcmonly.tsv`, the gnomAD frequency re-derivation, the screening
 > grid table, and the 49-tissue junction-presence scan. These are disclosed,
 > not papered over, in `docs/MISSING_COMPONENTS.md`. No replacement code was
-> written for them and nothing in this package is presented as original code
-> unless it is a byte-identical copy of a project script.
+> written for them at packaging (2026-12-19) and nothing in this package is
+> presented as original code unless it is a byte-identical copy of a project
+> script. Update 2026-12-20: one labelled reconstruction was added for item
+> A1 only (see docs/MISSING_COMPONENTS.md); it is not original code.
 
 ## Project description
 
@@ -142,7 +144,7 @@ where noted.
    script (see `docs/MISSING_COMPONENTS.md`, item A5); obtain
    GCST90435254 harmonised statistics and extract
    chr16:3,956,754–4,456,754 as for the other accessions.
-   ⚠️ `coloc_abf_hcmonly.tsv` likewise has no generator (item A1).
+   ✅ `coloc_abf_hcmonly.tsv` generator added 2026-12-20 as a clearly labelled reconstruction (`scripts/04_editorial_hcmonly_noncardiac/coloc_abf_hcmonly.py`, item A1); it reproduces the table exactly (max abs. numeric difference 0.0 over all 18 rows). The original driver remains not found.
 5. **Exercise heart rate** (`scripts/05_verweij2018_exercise_hr/analyze_verweij.py`)
    — needs the six Verweij 2018 files (access in `data/README_data_access.md`).
 6. **Ancestry-LD stress tests** (`scripts/06_strengthening_ancestry_ld/`)
