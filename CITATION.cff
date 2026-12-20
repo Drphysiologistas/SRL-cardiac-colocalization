@@ -1,21 +1,16 @@
-# [AUTHOR TO COMPLETE: replace every placeholder below before publishing.
-#  No DOI or repository URL exists for this package yet — do not invent one;
-#  add the real DOI/URL only after deposition (see README "Publishing").]
 cff-version: 1.2.0
 message: "If you use this code or the derived tables, please cite the manuscript and this package."
-title: "SRL_Analysis: colocalization of SRL splicing signals with hypertrophic cardiomyopathy and pulse rate at a locus containing a common predicted frameshift"
+title: "SRL_Analysis: colocalization of SRL splicing signals with hypertrophic cardiomyopathy and pulse rate"
 type: software
 authors:
-  - family-names: "[AUTHOR TO COMPLETE]"
-    given-names: "[AUTHOR TO COMPLETE]"
-    orcid: "[AUTHOR TO COMPLETE: https://orcid.org/XXXX-XXXX-XXXX-XXXX]"
-    affiliation: "[AUTHOR TO COMPLETE]"
-  # Add co-authors here: [AUTHOR TO COMPLETE]
-version: "[AUTHOR TO COMPLETE: e.g. 1.0.0]"
-date-released: "[AUTHOR TO COMPLETE: YYYY-MM-DD]"
-license: "[AUTHOR TO COMPLETE: confirm, e.g. MIT]"
-repository-code: "[AUTHOR TO COMPLETE: repository URL after creation]"
-doi: "[AUTHOR TO COMPLETE: DOI after Zenodo/OSF deposition]"
+  - family-names: "Abdel Monsef"
+    given-names: "Ahmed Shaban"
+    orcid: "https://orcid.org/0000-0002-4235-1613"
+    affiliation: "Department of Anatomy and Physiology, College of Medicine, Imam Mohammad Ibn Saud Islamic University (IMSIU), Riyadh 13317, Saudi Arabia"
+version: "1.0.0"
+date-released: "2026-12-20"
+license: "MIT"
+repository-code: "https://github.com/Drphysiologistas/SRL-cardiac-colocalization"
 abstract: >-
   Analysis code, derived tables, manifests and figures for colocalization
   (coloc.abf and SuSiE-coloc) of GWAS signals for hypertrophic cardiomyopathy
